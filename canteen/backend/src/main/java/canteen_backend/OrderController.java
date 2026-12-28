@@ -1,0 +1,156 @@
+package canteen_backend;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
+import org.springframework.http.ResponseEntity;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.UUID;
+import java.util.ArrayList;
+
+@RestController
+@RequestMapping("/api/orders")
+public class OrderController {
+
+    private static final Set<String> MEAL_TYPES = Set.of("早餐", "午餐", "晚餐");
+    private static final Set<String> DINING_TYPES = Set.of("堂食", "自取", "配送上门");
+    private static final Set<String> DIET_REQS = Set.of("常规", "低盐", "低糖", "软食", "流食");
+
+    private final JdbcTemplate jdbcTemplate;
+
+    public OrderController(JdbcTemplate jdbcTemplate) {
+        this.jdbcTemplate = jdbcTemplate;
+    }
+
+    @PostMapping
+    @Transactional
+    public Map<String, Object> create(@RequestBody OrderCreateRequest req) {
+        // 1. 必填项校验
+        if (req.archiveId() == null || req.archiveId().isBlank()
+                || req.mealDate() == null || req.mealType() == null
+                || req.setMealId() == null || req.setMealId().isBlank()
+                || req.diningType() == null) {
+            throw bad("archiveId、mealDate、mealType、setMealId、diningType 必填");
+        }
+        if (!MEAL_TYPES.contains(req.mealType())) throw bad("mealType 只能是 早餐/午餐/晚餐");
+        if (!DINING_TYPES.contains(req.diningType())) throw bad("diningType 只能是 堂食/自取/配送上门");
+
+        String dietReq = (req.dietReq() == null || req.dietReq().isBlank()) ? "常规" : req.dietReq();
+        if (!DIET_REQS.contains(dietReq)) throw bad("dietReq 取值不合法");
+
+        boolean delivery = "配送上门".equals(req.diningType());
+        if (delivery && (req.addressId() == null || req.addressId().isBlank()
+                || req.expectTime() == null)) {
+            throw bad("配送上门必须填 addressId 和 expectTime");
+        }
+
+        // 2. 查套餐（价格、餐次、状态以数据库为准）
+        List<Map<String, Object>> meals = jdbcTemplate.queryForList(
+                "SELECT meal_type, price, status, allergen, diet_tag FROM set_meal WHERE set_meal_id = ?",
+                req.setMealId());
+        if (meals.isEmpty()) throw bad("套餐不存在：" + req.setMealId());
+        Map<String, Object> meal = meals.get(0);
+        if (!"上架".equals(meal.get("status"))) throw bad("套餐已下架");
+        if (!req.mealType().equals(meal.get("meal_type"))) throw bad("该套餐不适用于这个餐次");
+        BigDecimal amount = (BigDecimal) meal.get("price");
+
+        // 3. 膳食禁忌校验（4.2.2）
+        List<Map<String, Object>> healths = jdbcTemplate.queryForList(
+                "SELECT allergic_history, chronic_tags FROM health_mock WHERE archive_id = ?",
+                req.archiveId());
+        if (healths.isEmpty()) throw bad("未找到该居民的健康档案：" + req.archiveId());
+        Map<String, Object> health = healths.get(0);
+
+        List<String> conflicts = new ArrayList<>();
+        for (String allergy : splitTags(health.get("allergic_history"))) {
+            for (String allergen : splitTags(meal.get("allergen"))) {
+                if (allergy.contains(allergen) || allergen.contains(allergy)) {
+                    conflicts.add("过敏原冲突：套餐含 " + allergen + "，健康档案过敏史含 " + allergy);
+                }
+            }
+        }
+
+        String chronic = health.get("chronic_tags") == null ? "" : health.get("chronic_tags").toString();
+        String dietTag = meal.get("diet_tag") == null ? "" : meal.get("diet_tag").toString();
+        if (chronic.contains("高血压") && !dietTag.contains("低盐")) {
+            conflicts.add("慢病冲突：高血压居民应选含“低盐”标签的套餐，该套餐膳食标签为“"
+                    + (dietTag.isBlank() ? "无" : dietTag) + "”");
+        }
+        if (chronic.contains("糖尿病") && !dietTag.contains("低糖")) {
+            conflicts.add("慢病冲突：糖尿病居民应选含“低糖”标签的套餐，该套餐膳食标签为“"
+                    + (dietTag.isBlank() ? "无" : dietTag) + "”");
+        }
+
+        if (!conflicts.isEmpty() && !Boolean.TRUE.equals(req.confirmConflict())) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT,
+                    String.join("；", conflicts) + "。如仍要下单，请在请求 JSON 里加 confirmConflict=true 后再提交");
+        }
+
+        // 3. 生成订单号、取餐码、时间
+        String day = LocalDate.now().format(DateTimeFormatter.BASIC_ISO_DATE); // yyyyMMdd
+        String prefix = "MEAL-" + day + "-";
+        Long used = jdbcTemplate.queryForObject(
+                "SELECT COUNT(*) FROM order_info WHERE order_id LIKE ?",
+                Long.class, prefix + "%");
+        String orderId = prefix + String.format("%04d", used + 1);
+
+        String pickupCode = delivery ? null
+                : UUID.randomUUID().toString().replace("-", "").substring(0, 6).toUpperCase();
+        LocalDateTime now = LocalDateTime.now().withNano(0);
+
+        // 4. 写订单（order_status 不写 → 用数据库默认值 待备餐）
+        jdbcTemplate.update("""
+                INSERT INTO order_info
+                    (order_id, archive_id, meal_date, meal_type, set_meal_id, dining_type,
+                     diet_req, address_id, expect_time, pickup_code, order_amount, order_time)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                orderId, req.archiveId(), req.mealDate(), req.mealType(), req.setMealId(),
+                req.diningType(), dietReq, req.addressId(), req.expectTime(),
+                pickupCode, amount, now);
+
+        // 5. 写第一条进度：下单
+        jdbcTemplate.update("""
+                INSERT INTO order_progress (order_id, node, node_time, operator)
+                VALUES (?, '下单', ?, '居民')
+                """, orderId, now);
+
+        // 6. 返回结果
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("orderId", orderId);
+        result.put("orderStatus", "待备餐");
+        result.put("orderAmount", amount);
+        result.put("pickupCode", pickupCode);
+        result.put("orderTime", now);
+        return result;
+    }
+
+    private static ResponseStatusException bad(String message) {
+        return new ResponseStatusException(HttpStatus.BAD_REQUEST, message);
+    }
+    private static List<String> splitTags(Object value) {
+        if (value == null) return List.of();
+        List<String> tags = new ArrayList<>();
+        for (String part : value.toString().split("[、,，]")) {
+            if (!part.isBlank()) tags.add(part.trim());
+        }
+        return tags;
+    }
+    @ExceptionHandler(ResponseStatusException.class)
+    public ResponseEntity<Map<String, Object>> handleResponseStatus(ResponseStatusException ex) {
+        Map<String, Object> body = new LinkedHashMap<>();
+        body.put("status", ex.getStatusCode().value());
+        body.put("message", ex.getReason());
+        return ResponseEntity.status(ex.getStatusCode()).body(body);
+    }
+}
