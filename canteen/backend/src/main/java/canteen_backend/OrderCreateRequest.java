@@ -12,6 +12,7 @@ public record OrderCreateRequest(
         String dietReq,
         String addressId,
         LocalDateTime expectTime,
-        Boolean confirmConflict
+        Boolean confirmConflict,
+        Boolean payConfirmed
 ) {
 }

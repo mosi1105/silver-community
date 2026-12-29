@@ -96,6 +96,18 @@ public class OrderController {
                     String.join("；", conflicts) + "。如仍要下单，请在请求 JSON 里加 confirmConflict=true 后再提交");
         }
 
+        // 3. 支付校验（4.2.3，内置模拟支付）
+        if (!Boolean.TRUE.equals(req.payConfirmed())) {
+            throw new ResponseStatusException(HttpStatus.PAYMENT_REQUIRED,
+                    "尚未完成支付：请把请求 JSON 中的 payConfirmed 设为 true 后再提交（4.2.3 支付）");
+        }
+        if (amount.compareTo(BigDecimal.ZERO) <= 0) {
+            throw new ResponseStatusException(HttpStatus.PAYMENT_REQUIRED,
+                    "支付失败：订单金额不合法");
+        }
+        String payResult = "支付成功";
+        BigDecimal paidAmount = amount;
+
         // 3. 生成订单号、取餐码、时间
         String day = LocalDate.now().format(DateTimeFormatter.BASIC_ISO_DATE); // yyyyMMdd
         String prefix = "MEAL-" + day + "-";
@@ -130,6 +142,8 @@ public class OrderController {
         result.put("orderId", orderId);
         result.put("orderStatus", "待备餐");
         result.put("orderAmount", amount);
+        result.put("payResult", payResult);
+        result.put("paidAmount", paidAmount);
         result.put("pickupCode", pickupCode);
         result.put("orderTime", now);
         return result;
