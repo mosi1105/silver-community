@@ -149,6 +149,42 @@ public class OrderController {
         return result;
     }
 
+    // 4.3 备餐派送（一）：食堂查询待备餐订单
+    @GetMapping("/pending")
+    public List<Map<String, Object>> listPending() {
+        return jdbcTemplate.queryForList("""
+                SELECT order_id, archive_id, meal_type, set_meal_id, dining_type,
+                       diet_req, expect_time, order_amount, order_time
+                FROM order_info
+                WHERE order_status = '待备餐'
+                ORDER BY order_time
+                """);
+    }
+
+    // 4.3 备餐派送（二）：食堂接单，待备餐 -> 备餐中，并记一条“备餐”进度
+    @PostMapping("/{orderId}/prepare")
+    @Transactional
+    public Map<String, Object> prepare(@PathVariable("orderId") String orderId) {
+        int n = jdbcTemplate.update(
+                "UPDATE order_info SET order_status = '备餐中' WHERE order_id = ? AND order_status = '待备餐'",
+                orderId);
+        if (n == 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "只有待备餐的订单才能开始备餐");
+        }
+        LocalDateTime now = LocalDateTime.now().withNano(0);
+        jdbcTemplate.update("""
+                INSERT INTO order_progress (order_id, node, node_time, operator)
+                VALUES (?, '备餐', ?, '食堂')
+                """, orderId, now);
+
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("orderId", orderId);
+        result.put("orderStatus", "备餐中");
+        result.put("node", "备餐");
+        result.put("nodeTime", now);
+        return result;
+    }
+
     private static ResponseStatusException bad(String message) {
         return new ResponseStatusException(HttpStatus.BAD_REQUEST, message);
     }
