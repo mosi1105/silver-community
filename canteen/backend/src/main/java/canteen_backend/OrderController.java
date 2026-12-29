@@ -185,6 +185,38 @@ public class OrderController {
         return result;
     }
 
+    // 4.3 备餐派送（三）：装盒
+    @PostMapping("/{orderId}/pack")
+    @Transactional
+    public Map<String, Object> pack(@PathVariable("orderId") String orderId) {
+        List<Map<String, Object>> rows = jdbcTemplate.queryForList(
+                "SELECT order_status FROM order_info WHERE order_id = ?", orderId);
+        if (rows.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "订单不存在：" + orderId);
+        }
+        String status = String.valueOf(rows.get(0).get("order_status"));
+        Long packed = jdbcTemplate.queryForObject(
+                "SELECT COUNT(*) FROM order_progress WHERE order_id = ? AND node = '装盒'",
+                Long.class, orderId);
+        if (!"备餐中".equals(status) || packed > 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT,
+                    packed > 0 ? "该订单已经装盒" : "只有备餐中的订单才能装盒");
+        }
+
+        LocalDateTime now = LocalDateTime.now().withNano(0);
+        jdbcTemplate.update("""
+                INSERT INTO order_progress (order_id, node, node_time, operator)
+                VALUES (?, '装盒', ?, '食堂')
+                """, orderId, now);
+
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("orderId", orderId);
+        result.put("orderStatus", "备餐中");
+        result.put("node", "装盒");
+        result.put("nodeTime", now);
+        return result;
+    }
+
     private static ResponseStatusException bad(String message) {
         return new ResponseStatusException(HttpStatus.BAD_REQUEST, message);
     }
