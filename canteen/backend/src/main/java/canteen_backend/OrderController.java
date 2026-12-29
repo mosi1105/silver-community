@@ -268,6 +268,82 @@ public class OrderController {
         return result;
     }
 
+    // 4.4 核销签收：堂食/自取凭取餐码，配送上门凭送达照片
+    @PostMapping("/{orderId}/receive")
+    @Transactional
+    public Map<String, Object> receive(@PathVariable("orderId") String orderId,
+                                       @RequestBody ReceiveRequest req) {
+        List<Map<String, Object>> rows = jdbcTemplate.queryForList(
+                "SELECT order_status, dining_type, pickup_code, deliverer_id FROM order_info WHERE order_id = ?",
+                orderId);
+        if (rows.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "订单不存在：" + orderId);
+        }
+        Map<String, Object> row = rows.get(0);
+        String status = String.valueOf(row.get("order_status"));
+        String diningType = String.valueOf(row.get("dining_type"));
+        boolean delivery = "配送上门".equals(diningType);
+
+        if (delivery) {
+            if (!"配送中".equals(status)) {
+                throw new ResponseStatusException(HttpStatus.CONFLICT, "只有配送中的订单才能签收");
+            }
+        } else {
+            if (!"备餐中".equals(status)) {
+                throw new ResponseStatusException(HttpStatus.CONFLICT, "只有备餐中的订单才能核销取餐");
+            }
+        }
+
+        Long packed = jdbcTemplate.queryForObject(
+                "SELECT COUNT(*) FROM order_progress WHERE order_id = ? AND node = '装盒'",
+                Long.class, orderId);
+        if (packed == null || packed == 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "请先完成装盒再核销签收");
+        }
+
+        if (delivery) {
+            if (req.checkPhoto() == null || req.checkPhoto().isBlank()) {
+                throw bad("配送签收必须填写 checkPhoto（送达照片路径或编号）");
+            }
+            if (req.checkPhoto().length() > 200) {
+                throw bad("checkPhoto 不能超过 200 个字符");
+            }
+        } else {
+            String dbCode = row.get("pickup_code") == null ? "" : String.valueOf(row.get("pickup_code"));
+            if (req.pickupCode() == null || !dbCode.equalsIgnoreCase(req.pickupCode().trim())) {
+                throw bad("取餐码不正确");
+            }
+        }
+
+        String newStatus = delivery ? "已完成" : "已取餐";
+        String photo = delivery ? req.checkPhoto().trim() : "—";
+        LocalDateTime now = LocalDateTime.now().withNano(0);
+
+        int n = jdbcTemplate.update("""
+            UPDATE order_info SET order_status = ?, check_time = ?, check_photo = ?
+            WHERE order_id = ? AND order_status = ?
+            """, newStatus, now, photo, orderId, status);
+        if (n == 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "订单状态已经变化，请刷新重试");
+        }
+
+        Object deliverer = row.get("deliverer_id");
+        String operator = delivery ? String.valueOf(deliverer) : "居民";
+        jdbcTemplate.update("""
+            INSERT INTO order_progress (order_id, node, node_time, deliverer_id, operator)
+            VALUES (?, '送达核销', ?, ?, ?)
+            """, orderId, now, deliverer, operator);
+
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("orderId", orderId);
+        result.put("orderStatus", newStatus);
+        result.put("checkTime", now);
+        result.put("checkPhoto", photo);
+        result.put("node", "送达核销");
+        result.put("nodeTime", now);
+        return result;
+    }
+
     private static ResponseStatusException bad(String message) {
         return new ResponseStatusException(HttpStatus.BAD_REQUEST, message);
     }
