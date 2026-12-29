@@ -48,6 +48,12 @@ public class OrderController {
         String dietReq = (req.dietReq() == null || req.dietReq().isBlank()) ? "常规" : req.dietReq();
         if (!DIET_REQS.contains(dietReq)) throw bad("dietReq 取值不合法");
 
+        // 4.2.1 在线订餐：支持提前一天预订，用餐日不能早于明天
+        LocalDate tomorrow = LocalDate.now().plusDays(1);
+        if (req.mealDate().isBefore(tomorrow)) {
+            throw bad("至少提前一天预订：用餐日期不能早于 " + tomorrow);
+        }
+
         boolean delivery = "配送上门".equals(req.diningType());
         if (delivery && (req.addressId() == null || req.addressId().isBlank()
                 || req.expectTime() == null)) {
@@ -56,13 +62,26 @@ public class OrderController {
 
         // 2. 查套餐（价格、餐次、状态以数据库为准）
         List<Map<String, Object>> meals = jdbcTemplate.queryForList(
-                "SELECT meal_type, price, status, allergen, diet_tag FROM set_meal WHERE set_meal_id = ?",
+                "SELECT meal_type, price, status, allergen, diet_tag, daily_limit FROM set_meal WHERE set_meal_id = ?",
                 req.setMealId());
         if (meals.isEmpty()) throw bad("套餐不存在：" + req.setMealId());
         Map<String, Object> meal = meals.get(0);
         if (!"上架".equals(meal.get("status"))) throw bad("套餐已下架");
         if (!req.mealType().equals(meal.get("meal_type"))) throw bad("该套餐不适用于这个餐次");
         BigDecimal amount = (BigDecimal) meal.get("price");
+
+        // 4.1 每日数量上限：同一套餐 + 同一用餐日，已占用份数（已取消的不算）
+        Integer dailyLimit = meal.get("daily_limit") == null
+                ? null : ((Number) meal.get("daily_limit")).intValue();
+        if (dailyLimit != null) {
+            Long booked = jdbcTemplate.queryForObject(
+                    "SELECT COUNT(*) FROM order_info WHERE set_meal_id = ? AND meal_date = ? AND order_status <> '已取消'",
+                    Long.class, req.setMealId(), req.mealDate());
+            if (booked != null && booked >= dailyLimit) {
+                throw new ResponseStatusException(HttpStatus.CONFLICT,
+                        "该套餐在 " + req.mealDate() + " 的预订量已达每日上限（" + dailyLimit + " 份）");
+            }
+        }
 
         // 3. 膳食禁忌校验（4.2.2）
         List<Map<String, Object>> healths = jdbcTemplate.queryForList(
@@ -147,6 +166,58 @@ public class OrderController {
         result.put("pickupCode", pickupCode);
         result.put("orderTime", now);
         return result;
+    }
+
+    // 居民查订单详情 + 进度时间线
+    @GetMapping("/{orderId}")
+    public Map<String, Object> getOrder(@PathVariable("orderId") String orderId) {
+        List<Map<String, Object>> rows = jdbcTemplate.queryForList("""
+                SELECT o.order_id, o.archive_id,
+                       DATE_FORMAT(o.meal_date, '%Y-%m-%d') AS meal_date, o.meal_type, o.set_meal_id,
+                       m.set_name, o.dining_type, o.diet_req, o.address_id, o.expect_time,
+                       o.pickup_code, o.order_amount, o.order_status, o.deliverer_id,
+                       o.order_time, o.check_time, o.check_photo, o.cancel_reason
+                FROM order_info o JOIN set_meal m ON m.set_meal_id = o.set_meal_id
+                WHERE o.order_id = ?
+                """, orderId);
+        if (rows.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "订单不存在：" + orderId);
+        }
+        Map<String, Object> result = new LinkedHashMap<>(rows.get(0));
+        result.put("progress", jdbcTemplate.queryForList("""
+                SELECT progress_id, node, node_time, deliverer_id, operator, remark
+                FROM order_progress WHERE order_id = ? ORDER BY node_time, progress_id
+                """, orderId));
+        return result;
+    }
+
+    // 4.3 食堂备餐汇总：按用餐日、餐次、套餐统计待备餐份数
+    @GetMapping("/prep-summary")
+    public List<Map<String, Object>> prepSummary(
+            @RequestParam(value = "mealDate", required = false) String mealDate) {
+        String sql = """
+                SELECT DATE_FORMAT(o.meal_date, '%Y-%m-%d') AS meal_date,
+                       o.meal_type, o.set_meal_id, m.set_name,
+                       COUNT(*) AS portion_count
+                FROM order_info o JOIN set_meal m ON m.set_meal_id = o.set_meal_id
+                WHERE o.order_status = '待备餐'
+                """;
+        if (mealDate != null && !mealDate.isBlank()) {
+            try {
+                LocalDate.parse(mealDate);
+            } catch (Exception e) {
+                throw bad("日期格式必须是 YYYY-MM-DD");
+            }
+            return jdbcTemplate.queryForList(sql + """
+                     AND o.meal_date = ?
+                    GROUP BY o.meal_date, o.meal_type, o.set_meal_id, m.set_name
+                    ORDER BY o.meal_date, o.meal_type, o.set_meal_id
+                    """, mealDate);
+        }
+        return jdbcTemplate.queryForList(sql + """
+                 GROUP BY o.meal_date, o.meal_type, o.set_meal_id, m.set_name
+                 ORDER BY o.meal_date, o.meal_type, o.set_meal_id
+                """);
     }
 
     // 4.3 备餐派送（一）：食堂查询待备餐订单
