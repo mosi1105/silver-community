@@ -216,6 +216,57 @@ public class OrderController {
         result.put("nodeTime", now);
         return result;
     }
+    // 4.3 备餐派送（四）：装盒后派单，备餐中 -> 配送中
+    @PostMapping("/{orderId}/dispatch")
+    @Transactional
+    public Map<String, Object> dispatch(@PathVariable("orderId") String orderId,
+                                        @RequestBody DispatchRequest req) {
+        String delivererId = req.delivererId() == null ? "" : req.delivererId().trim();
+        if (delivererId.isEmpty()) throw bad("delivererId 必填");
+        if (delivererId.length() > 8) throw bad("delivererId 不能超过 8 个字符");
+
+        List<Map<String, Object>> rows = jdbcTemplate.queryForList(
+                "SELECT order_status, dining_type FROM order_info WHERE order_id = ?", orderId);
+        if (rows.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "订单不存在：" + orderId);
+        }
+        String status = String.valueOf(rows.get(0).get("order_status"));
+        String diningType = String.valueOf(rows.get(0).get("dining_type"));
+        if (!"配送上门".equals(diningType)) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "只有配送上门的订单才能派单");
+        }
+        if (!"备餐中".equals(status)) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "只有备餐中的订单才能派单");
+        }
+
+        Long packed = jdbcTemplate.queryForObject(
+                "SELECT COUNT(*) FROM order_progress WHERE order_id = ? AND node = '装盒'",
+                Long.class, orderId);
+        if (packed == null || packed == 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "请先完成装盒再派单");
+        }
+
+        int n = jdbcTemplate.update(
+                "UPDATE order_info SET order_status = '配送中', deliverer_id = ? WHERE order_id = ? AND order_status = '备餐中'",
+                delivererId, orderId);
+        if (n == 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "订单状态已经变化，请刷新重试");
+        }
+
+        LocalDateTime now = LocalDateTime.now().withNano(0);
+        jdbcTemplate.update("""
+            INSERT INTO order_progress (order_id, node, node_time, deliverer_id, operator)
+            VALUES (?, '配送中', ?, ?, '食堂')
+            """, orderId, now, delivererId);
+
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("orderId", orderId);
+        result.put("orderStatus", "配送中");
+        result.put("delivererId", delivererId);
+        result.put("node", "配送中");
+        result.put("nodeTime", now);
+        return result;
+    }
 
     private static ResponseStatusException bad(String message) {
         return new ResponseStatusException(HttpStatus.BAD_REQUEST, message);
