@@ -344,6 +344,68 @@ public class OrderController {
         return result;
     }
 
+    // 4.5 评价管理（一）：居民评价，已取餐/已完成可评，一单一评
+    @PostMapping("/{orderId}/evaluation")
+    @Transactional
+    public Map<String, Object> evaluate(@PathVariable("orderId") String orderId,
+                                        @RequestBody EvaluationRequest req) {
+        List<Map<String, Object>> orders = jdbcTemplate.queryForList(
+                "SELECT order_status FROM order_info WHERE order_id = ?", orderId);
+        if (orders.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "订单不存在：" + orderId);
+        }
+        String status = String.valueOf(orders.get(0).get("order_status"));
+        if (!Set.of("已取餐", "已完成").contains(status)) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT,
+                    "只有已取餐或已完成的订单才能评价");
+        }
+        if (req.score() == null) throw bad("score 必填");
+        if (req.score() < 1 || req.score() > 5) throw bad("score 必须是 1~5 的整数");
+
+        String content = req.content() == null ? null : req.content().trim();
+        if (content != null && content.length() > 200) throw bad("content 不能超过 200 个字符");
+
+        Long cnt = jdbcTemplate.queryForObject(
+                "SELECT COUNT(*) FROM evaluation WHERE order_id = ?", Long.class, orderId);
+        if (cnt != null && cnt > 0) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "该订单已经评价过（一单一评）");
+        }
+
+        LocalDateTime now = LocalDateTime.now().withNano(0);
+        jdbcTemplate.update("""
+            INSERT INTO evaluation (order_id, score, content, eval_time)
+            VALUES (?, ?, ?, ?)
+            """, orderId, req.score(), content, now);
+        return evaluationResult(orderId);
+    }
+
+    // 4.5 评价管理（二）：运营方回复评价（可选）
+    @PostMapping("/{orderId}/evaluation/reply")
+    public Map<String, Object> replyEvaluation(@PathVariable("orderId") String orderId,
+                                               @RequestBody EvaluationReplyRequest req) {
+        List<Map<String, Object>> rows = jdbcTemplate.queryForList(
+                "SELECT eval_id FROM evaluation WHERE order_id = ?", orderId);
+        if (rows.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "该订单还没有评价：" + orderId);
+        }
+        String reply = req.reply() == null ? "" : req.reply().trim();
+        if (reply.isEmpty()) throw bad("reply 必填");
+        if (reply.length() > 200) throw bad("reply 不能超过 200 个字符");
+        jdbcTemplate.update("UPDATE evaluation SET reply = ? WHERE order_id = ?", reply, orderId);
+        return evaluationResult(orderId);
+    }
+
+    // 4.5 评价管理（三）：查询某个订单的评价
+    @GetMapping("/{orderId}/evaluation")
+    public Map<String, Object> getEvaluation(@PathVariable("orderId") String orderId) {
+        Long cnt = jdbcTemplate.queryForObject(
+                "SELECT COUNT(*) FROM evaluation WHERE order_id = ?", Long.class, orderId);
+        if (cnt == null || cnt == 0) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "该订单还没有评价：" + orderId);
+        }
+        return evaluationResult(orderId);
+    }
+
     private static ResponseStatusException bad(String message) {
         return new ResponseStatusException(HttpStatus.BAD_REQUEST, message);
     }
@@ -361,5 +423,18 @@ public class OrderController {
         body.put("status", ex.getStatusCode().value());
         body.put("message", ex.getReason());
         return ResponseEntity.status(ex.getStatusCode()).body(body);
+    }
+    private Map<String, Object> evaluationResult(String orderId) {
+        Map<String, Object> row = jdbcTemplate.queryForMap(
+                "SELECT eval_id, order_id, score, content, eval_time, reply FROM evaluation WHERE order_id = ?",
+                orderId);
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("evalId", row.get("eval_id"));
+        result.put("orderId", row.get("order_id"));
+        result.put("score", row.get("score"));
+        result.put("content", row.get("content"));
+        result.put("evalTime", row.get("eval_time"));
+        result.put("reply", row.get("reply"));
+        return result;
     }
 }
