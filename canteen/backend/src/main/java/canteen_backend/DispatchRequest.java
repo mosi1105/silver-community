@@ -1,4 +1,4 @@
 package canteen_backend;
 
-public class DispatchRequest {
+public record DispatchRequest(String delivererId) {
 }
