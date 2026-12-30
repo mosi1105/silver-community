@@ -1,0 +1,284 @@
+<mxfile host="Electron">
+  <diagram name="第 1 页" id="b3dyKifA8Efj8ddsEyJN">
+    <mxGraphModel dx="753" dy="1072" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="居民" vertex="1">
+          <mxGeometry height="100" width="100" x="70" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="社区工作人员" vertex="1">
+          <mxGeometry height="100" width="100" x="110" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="管理者" vertex="1">
+          <mxGeometry height="100" width="100" x="510" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="卫生服务站" vertex="1">
+          <mxGeometry height="100" width="100" x="500" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="1.1 信息的受理" vertex="1">
+          <mxGeometry height="100" width="140" x="290" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-7" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" value="F0 待审核信息" vertex="1">
+          <mxGeometry height="30" width="120" x="280" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-8" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" value="F1 居民基础信息表" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-9" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" value="F2 住宅信息表" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-10" parent="1" style="shape=partialRectangle;whiteSpace=wrap;html=1;left=0;right=0;fillColor=none;" value="F3 医生信息表" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-11" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="190" y="240" as="sourcePoint" />
+            <mxPoint x="240" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-12" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-11" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="居民基础信息" vertex="1">
+          <mxGeometry relative="1" x="-0.0486" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-13" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.236;exitY=0.073;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="220" as="sourcePoint" />
+            <mxPoint x="360" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-14" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.45;entryY=0.013;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="200" as="sourcePoint" />
+            <mxPoint x="470" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-15" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="WK2tsHqNdnueiq4_mgaa-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="460" y="270" as="sourcePoint" />
+            <mxPoint x="510" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-16" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="待审核信息" vertex="1">
+          <mxGeometry relative="1" x="0.0296" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="1.2 居民信息维护" vertex="1">
+          <mxGeometry height="80" width="120" x="320" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-18" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.017;exitY=0.153;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.442;entryY=0.033;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="410" as="sourcePoint" />
+            <mxPoint x="440" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-19" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="审核通过的信息" vertex="1">
+          <mxGeometry relative="1" x="0.0068" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-20" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-8" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="WK2tsHqNdnueiq4_mgaa-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="530" as="sourcePoint" />
+            <mxPoint x="450" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-23" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="240" y="320" as="sourcePoint" />
+            <mxPoint x="290" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-24" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="证件或人脸信息" vertex="1">
+          <mxGeometry relative="1" x="0.0711" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-25" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.977;exitY=0.413;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.002;entryY=0.647;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="230" y="340" as="sourcePoint" />
+            <mxPoint x="280" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-26" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="家庭绑定信息" vertex="1">
+          <mxGeometry relative="1" x="0.0352" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="1.3 住宅信息维护" vertex="1">
+          <mxGeometry height="80" width="120" x="420" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="1.4 医生信息维护" vertex="1">
+          <mxGeometry height="80" width="120" x="570" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-29" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=-0.023;exitY=0.413;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.408;entryY=0.025;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="420" as="sourcePoint" />
+            <mxPoint x="460" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-30" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="审核通过的信息" vertex="1">
+          <mxGeometry relative="1" x="0.0666" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-31" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0.088;entryY=0.8;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="169" y="295" as="sourcePoint" />
+            <mxPoint x="301.32000000000005" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-32" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="住宅信息" vertex="1">
+          <mxGeometry relative="1" x="-0.3198" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-33" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-8" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.658;exitY=-0.044;exitDx=0;exitDy=0;exitPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="480" as="sourcePoint" />
+            <mxPoint x="380" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-35" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="1.5 审核结果反馈" vertex="1">
+          <mxGeometry height="80" width="210" x="360" y="703" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-36" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1.019;exitY=0.391;exitDx=0;exitDy=0;exitPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="250" y="70" as="sourcePoint" />
+            <mxPoint x="300" y="20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-37" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="入户或在线下采集核对的信息" vertex="1">
+          <mxGeometry relative="1" x="-0.4136" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-38" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="WK2tsHqNdnueiq4_mgaa-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="400" y="160" as="sourcePoint" />
+            <mxPoint x="450" y="110" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-39" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="医生信息" vertex="1">
+          <mxGeometry relative="1" x="0.1367" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-40" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="WK2tsHqNdnueiq4_mgaa-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="749" y="280" as="sourcePoint" />
+            <mxPoint x="710" y="411" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-41" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="审核通过的信息" vertex="1">
+          <mxGeometry relative="1" x="0.0666" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-42" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-9" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.354;entryY=1.024;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="590" as="sourcePoint" />
+            <mxPoint x="440" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-43" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-10" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="590" as="sourcePoint" />
+            <mxPoint x="560" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="居民" vertex="1">
+          <mxGeometry height="100" width="100" x="160" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="社区工作人员" vertex="1">
+          <mxGeometry height="100" width="100" x="330" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="卫生服务站" vertex="1">
+          <mxGeometry height="100" width="100" x="520" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-47" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-17" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.612;exitY=0.975;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="WK2tsHqNdnueiq4_mgaa-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="310" y="680" as="sourcePoint" />
+            <mxPoint x="360" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-50" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-47" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="处理结果" vertex="1">
+          <mxGeometry relative="1" x="0.6197" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-48" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-27" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.798;entryY=0.121;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="550" y="700" as="sourcePoint" />
+            <mxPoint x="600" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-51" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="处理结果" vertex="1">
+          <mxGeometry relative="1" x="0.5972" y="2" as="geometry">
+            <mxPoint y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-49" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-28" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="WK2tsHqNdnueiq4_mgaa-35" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="560" y="680" as="sourcePoint" />
+            <mxPoint x="610" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-52" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-49" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="处理结果" vertex="1">
+          <mxGeometry relative="1" x="-0.3719" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-53" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-35" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.414;entryY=0.008;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-44" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="220" y="730" as="sourcePoint" />
+            <mxPoint x="270" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-54" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-53" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="审核结果" vertex="1">
+          <mxGeometry relative="1" x="-0.0412" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-55" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-35" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.281;exitY=0.974;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.361;entryY=0.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-45" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="850" as="sourcePoint" />
+            <mxPoint x="380" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-56" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-55" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="审核结果" vertex="1">
+          <mxGeometry relative="1" x="0.1808" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-57" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-35" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.662;entryY=-0.016;entryDx=0;entryDy=0;entryPerimeter=0;" target="WK2tsHqNdnueiq4_mgaa-46" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="810" as="sourcePoint" />
+            <mxPoint x="670" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WK2tsHqNdnueiq4_mgaa-58" connectable="0" parent="WK2tsHqNdnueiq4_mgaa-57" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="审核结果" vertex="1">
+          <mxGeometry relative="1" x="-0.0373" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8BH23b4PaQYqKNxWED3z-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="管理者" vertex="1">
+          <mxGeometry height="100" width="100" x="680" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="8BH23b4PaQYqKNxWED3z-2" edge="1" parent="1" source="WK2tsHqNdnueiq4_mgaa-35" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="8BH23b4PaQYqKNxWED3z-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="610" y="800" as="sourcePoint" />
+            <mxPoint x="660" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8BH23b4PaQYqKNxWED3z-3" connectable="0" parent="8BH23b4PaQYqKNxWED3z-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="处理结果" vertex="1">
+          <mxGeometry relative="1" x="-0.0979" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
