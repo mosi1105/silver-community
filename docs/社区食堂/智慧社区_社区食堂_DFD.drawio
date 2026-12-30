@@ -1,0 +1,987 @@
+<mxfile host="Electron" pages="3">
+  <diagram name="4社区食堂-顶层（张子皓）" id="4社区食堂-顶层">
+    <mxGraphModel style="default-style2">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;居民&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="2">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=1;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,1,0],[1,0.5,0],[0.5,0,0],[0,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="160" x="60" y="120" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="3">
+          <mxCell parent="1" style="vsdxID=5;fillColor=none;gradientColor=none;shape=stencil(rVFBDsIwDHtNj5VCK14wxj8ilm0VZZ3SAuX3tAoIBhwQ4mbHjhMlyjZxxJmUgZg47OnsujQqu1HGuGkkdqkgZVtlmz4wDRyOUyd8xuqs6BBONSFLH9QOAxdha6FbcSLvisR5oQEvvfegFXyMgqwxu6g5JEwuTIupHnkgXcbo3uNwyxEpnonmt/Ivi/1nLfhirQIeZ+6d9/KlZ/31LaUkL7XtFQ==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0],[0.5,0.5,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="320" width="320" x="600" y="280" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="4" parent="3" style="text;vsdxID=5;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;0&lt;br/&gt;&lt;br/&gt;社区食堂子系统&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="240" width="280" x="20" y="40" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;订餐请求（套餐/餐次/就餐方式/膳食要求/期望时间/住宅编号）、&lt;br/&gt;          支付确认、取餐码或签收确认、评价、查询要求&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="5">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=11;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="46" width="560" x="220" y="134" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;套餐清单、禁忌冲突提示、订单编号/取餐码、&lt;br/&gt;支付结果、 核销结果、订单进度（配送进度）&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="6">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=15;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="453" x="80" y="320" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;食堂&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="7">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=19;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,1,0],[1,0.5,0],[0.5,0,0],[0,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="160" x="1320" y="120" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;套餐维护信息（新增/修改/上下架）、备餐与派单指令、&lt;br/&gt;  对账统计条件&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="8">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=23;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="453" x="836" y="171" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;维护结果、备餐汇总单、对账报表、评价汇总&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="9">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=26;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="367" x="1052" y="300" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;配送员&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="10">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=27;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,1,0],[1,0.5,0],[0.5,0,0],[0,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="160" x="80" y="720" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;接单确认、送达签收信息（送达照片）&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="11">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=29;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="305" x="167" y="571" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;派单信息（订单编号、住宅地址、取餐码）&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="12">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=31;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="30" width="354" x="406" y="710" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="13" parent="1" vertex="1">
+          <mxGeometry x="620" y="354" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="14">
+          <mxCell edge="1" parent="1" source="2" style="vsdxID=13;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="13">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="15" parent="1" vertex="1">
+          <mxGeometry x="679" y="297" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="16">
+          <mxCell edge="1" parent="1" source="2" style="vsdxID=10;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="15">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="17" parent="1" vertex="1">
+          <mxGeometry x="679" y="578" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="18">
+          <mxCell edge="1" parent="1" source="10" style="vsdxID=30;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="17">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="19" parent="1" vertex="1">
+          <mxGeometry x="621" y="520" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="20">
+          <mxCell edge="1" parent="1" source="10" style="vsdxID=28;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="19">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="21" parent="1" vertex="1">
+          <mxGeometry x="898" y="360" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="22">
+          <mxCell edge="1" parent="1" source="7" style="vsdxID=25;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="21">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="23" parent="1" vertex="1">
+          <mxGeometry x="839" y="301" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="24">
+          <mxCell edge="1" parent="1" source="7" style="vsdxID=22;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="23">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="25">
+          <mxCell parent="1" vertex="1" visible="0">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="第1层" id="第一层">
+    <mxGraphModel dx="1464" dy="1562" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" tags="背景" id="2">
+          <mxCell parent="1" style="vsdxID=2;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="790" y="629" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="3" parent="2" style="text;vsdxID=2;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.1&lt;br/&gt;套餐管理&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="4">
+          <mxCell parent="1" style="vsdxID=4;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="790" y="849" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="5" parent="4" style="text;vsdxID=4;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.2&lt;br/&gt;订餐&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="6">
+          <mxCell parent="1" style="vsdxID=5;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="1340" y="849" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="7" parent="6" style="text;vsdxID=5;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.3&lt;br/&gt;备餐派送&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="8">
+          <mxCell parent="1" style="vsdxID=6;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="790" y="1229" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="9" parent="8" style="text;vsdxID=6;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.4&lt;br/&gt;核销签收&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="10">
+          <mxCell parent="1" style="vsdxID=7;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="1340" y="349" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="11" parent="10" style="text;vsdxID=7;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.5&lt;br/&gt;评价管理&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="12">
+          <mxCell parent="1" style="vsdxID=8;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="790" y="349" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="13" parent="12" style="text;vsdxID=8;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.6&lt;br/&gt;对账统计&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;居民&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="14">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=10;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="520" y="889" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;配送员&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="15">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=11;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="1680" y="889" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;食堂&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="16">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=12;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0],[1,0,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="520" y="669" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;套餐维护信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="75">
+          <mxCell edge="1" parent="1" style="vsdxID=16;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1" as="offset" />
+              <Array as="points" />
+              <mxPoint x="640" y="689" as="sourcePoint" />
+              <mxPoint x="793" y="689" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;维护结果&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="76">
+          <mxCell edge="1" parent="1" style="vsdxID=18;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+              <mxPoint x="640" y="729" as="sourcePoint" />
+              <mxPoint x="792" y="729" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D1 套餐表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="17">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=20;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="120" x="1040" y="689" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" tags="背景" id="77">
+          <mxCell edge="1" parent="1" style="vsdxID=30;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+              <mxPoint x="640" y="909" as="sourcePoint" />
+              <mxPoint x="792" y="909" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="78">
+          <mxCell edge="1" parent="1" style="vsdxID=35;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+              <mxPoint x="640" y="949" as="sourcePoint" />
+              <mxPoint x="792" y="949" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;套餐清单/禁忌冲突提示/支付结果/订单号·取餐码&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="18">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=36;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="26" width="150" x="640" y="983" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;菜单查询/订餐请求/支付确认&lt;/font&gt;&lt;font style=&quot;font-size:16.93px;font-family:Themed;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="19">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=38;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="124" x="656" y="855" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D2 订单表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="20">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=41;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="120" x="1080" y="869" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D5 居民信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="21">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=45;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="140" x="640" y="1109" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D6 住宅信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="22">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=46;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="140" x="800" y="1109" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D7 健康档案&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="23">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=47;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="140" x="970" y="1109" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D3 订单进度表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="24">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=56;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="180" x="1050" y="949" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;派单信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="79">
+          <mxCell edge="1" parent="1" style="vsdxID=62;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+              <mxPoint x="1497" y="907" as="sourcePoint" />
+              <mxPoint x="1680" y="907" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;接单确定&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="80">
+          <mxCell edge="1" parent="1" style="vsdxID=65;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+              <mxPoint x="1497" y="948" as="sourcePoint" />
+              <mxPoint x="1680" y="948" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;食堂&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="25">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=66;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="1360" y="669" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="81">
+          <mxCell edge="1" parent="1" style="vsdxID=67;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1400" y="749" as="sourcePoint" />
+              <mxPoint x="1400" y="851" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="82">
+          <mxCell edge="1" parent="1" style="vsdxID=68;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1440" y="749" as="sourcePoint" />
+              <mxPoint x="1440" y="852" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;备餐/派单指令&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="26">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=69;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1212" y="780" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;备餐汇总表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="27">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=70;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1385" y="779" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;居民&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="28">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=71;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="1680" y="669" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;取餐码，签收确认&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="29">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=76;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="321" x="549" y="1229" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;配送员&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="30">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=78;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="1680" y="1189" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;送达信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="31">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=81;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1285" y="1215" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;核销/签收结果&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="32">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=85;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="520" y="1275" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;评价&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="33">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=88;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1505" y="500" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D4 评价表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="34">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=91;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="120" x="1100" y="349" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;评价结果&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="35">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=102;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1425" y="575" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;对账报表、评价汇总&lt;/font&gt;&lt;font style=&quot;font-size:16.93px;font-family:Themed;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="36">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=108;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="600" y="455" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="37" parent="1" vertex="1">
+          <mxGeometry x="1345" y="958" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="38">
+          <mxCell edge="1" parent="1" source="37" style="vsdxID=109;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="24">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" tags="连接线" id="39">
+          <mxCell edge="1" parent="1" source="12" style="vsdxID=107;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;exitX=0.14375;exitY=0.85;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.8333333333333334;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="16">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="792.35" y="488.42" />
+                <mxPoint x="619.58" y="488.42" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;对账/统计条件&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="40">
+          <mxCell edge="1" parent="1" source="16" style="vsdxID=104;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.14375;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;" target="12">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="580" y="372.42" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="41" parent="1" vertex="1">
+          <mxGeometry x="1680" y="669" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="42">
+          <mxCell edge="1" parent="1" source="10" style="vsdxID=101;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.85;exitY=0.85;exitDx=0;exitDy=0;exitPerimeter=0;" target="41">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;评价回复&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="43">
+          <mxCell edge="1" parent="1" source="16" style="vsdxID=99;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="10">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1" as="offset" />
+              <Array as="points">
+                <mxPoint x="502.12" y="709" />
+                <mxPoint x="502.12" y="331.12" />
+                <mxPoint x="1420" y="331.12" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="44">
+          <mxCell edge="1" parent="1" source="34" style="vsdxID=98;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.85;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;" target="12">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1" as="offset" />
+              <Array as="points">
+                <mxPoint x="1082.12" y="369" />
+                <mxPoint x="1082.12" y="372.42" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="45">
+          <mxCell edge="1" parent="1" source="10" style="vsdxID=97;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.14375;exitY=0.14375;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="34">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1342.35" y="368.58" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="46">
+          <mxCell edge="1" parent="1" source="24" style="vsdxID=96;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#156082;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="12">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1095" y="926.88" />
+                <mxPoint x="980" y="926.88" />
+                <mxPoint x="980" y="526.88" />
+                <mxPoint x="870" y="526.88" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="47">
+          <mxCell edge="1" parent="1" source="20" style="vsdxID=95;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#156082;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.85;entryY=0.85;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="12">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint y="-1" as="offset" />
+              <Array as="points">
+                <mxPoint x="1110" y="746.88" />
+                <mxPoint x="1103.33" y="746.88" />
+                <mxPoint x="1022.12" y="746.88" />
+                <mxPoint x="1022.12" y="485.58" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="48">
+          <mxCell edge="1" parent="1" source="17" style="vsdxID=94;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="12">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1100" y="469" />
+                <mxPoint x="980.4" y="469" />
+                <mxPoint x="980.4" y="429" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="49">
+          <mxCell edge="1" parent="1" source="10" style="vsdxID=90;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="20">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1420" y="609" />
+                <mxPoint x="1170" y="609" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="50">
+          <mxCell edge="1" parent="1" source="28" style="vsdxID=87;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="10">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="51">
+          <mxCell edge="1" parent="1" source="14" style="vsdxID=83;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="501.82" y="929" />
+                <mxPoint x="501.82" y="1309" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="52">
+          <mxCell edge="1" parent="1" source="24" style="vsdxID=82;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1140" y="1211.12" />
+                <mxPoint x="870" y="1211.12" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="53">
+          <mxCell edge="1" parent="1" source="30" style="vsdxID=80;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.85;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1" as="offset" />
+              <Array as="points">
+                <mxPoint x="1243.33" y="1229" />
+                <mxPoint x="926.58" y="1229" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="54">
+          <mxCell edge="1" parent="1" source="14" style="vsdxID=75;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.14375;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;" target="8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="580" y="1252.42" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="55">
+          <mxCell edge="1" parent="1" source="20" style="vsdxID=74;edgeStyle=none;startArrow=block;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="8">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1140" y="931.12" />
+                <mxPoint x="1240" y="931.12" />
+                <mxPoint x="1240" y="1309" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="连接线" id="56">
+          <mxCell edge="1" parent="1" source="22" style="vsdxID=73;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="6">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="870" y="1169" />
+                <mxPoint x="1136.67" y="1169" />
+                <mxPoint x="1236.67" y="1169" />
+                <mxPoint x="1420" y="1169" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="57">
+          <mxCell edge="1" parent="1" source="6" style="vsdxID=72;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.85;exitY=0.14375;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="28">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="58" parent="57" style="text;vsdxID=72;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=321.2227780898012" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;订单/配送进度&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="260.94" as="geometry">
+            <mxPoint x="-130.47" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="连接线" id="59">
+          <mxCell edge="1" parent="1" source="2" style="vsdxID=63;edgeStyle=none;startArrow=block;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="17">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="976.67" y="709" />
+                <mxPoint x="1018.79" y="709" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="60" parent="1" vertex="1">
+          <mxGeometry x="1343" y="906" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="61">
+          <mxCell edge="1" parent="1" source="20" style="vsdxID=60;edgeStyle=none;startArrow=block;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="60">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="62" parent="1" vertex="1">
+          <mxGeometry x="947" y="949" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="63">
+          <mxCell edge="1" parent="1" source="62" style="vsdxID=57;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="24">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="64" parent="63" style="text;vsdxID=57;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=10.738169924210865" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="104.51" as="geometry">
+            <mxPoint x="-52.255" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="背景" id="65">
+          <mxCell edge="1" parent="1" source="23" style="vsdxID=52;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.85;entryY=0.85;entryDx=0;entryDy=0;entryPerimeter=0;" target="4">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="66" parent="65" style="text;vsdxID=52;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=47.41765949874173" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="167.63" as="geometry">
+            <mxPoint x="-84.815" y="-0.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="67" parent="1" vertex="1">
+          <mxGeometry x="947" y="908" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="68">
+          <mxCell edge="1" parent="1" source="67" style="vsdxID=42;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="20">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="69" parent="68" style="text;vsdxID=42;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=351.7063862859919" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="134.11" as="geometry">
+            <mxPoint x="-68.055" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" tags="连接线" id="70">
+          <mxCell edge="1" parent="1" source="17" style="vsdxID=43;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;jumpStyle=arc;" target="4">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points">
+                <mxPoint x="1100" y="809" />
+                <mxPoint x="983.33" y="809" />
+                <mxPoint x="870" y="809" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="71">
+          <mxCell edge="1" parent="1" source="21" style="vsdxID=48;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.14375;entryY=0.85;entryDx=0;entryDy=0;entryPerimeter=0;" target="4">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="72" parent="71" style="text;vsdxID=48;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=309.96155903390263" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="161.03" as="geometry">
+            <mxPoint x="-81.515" y="-0.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="背景" id="73">
+          <mxCell edge="1" parent="1" source="22" style="vsdxID=49;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="4">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="74" parent="73" style="text;vsdxID=49;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=270.00000050246837" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="100" as="geometry">
+            <mxPoint x="-51" y="-0.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="连接线 连接线 流程图" id="83">
+          <mxCell parent="1" vertex="1" visible="0">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="第 2 层（4.2 ）" id="第_2_层（4.2_）">
+    <mxGraphModel dx="767" dy="913" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:33.87px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;居民&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="2">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=1;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[1,0.5,0],[0.5,0,0],[0.5,0.5,0],[0.5,0.5,0],[1,0.25,0],[1,0.75,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="80" width="120" x="1297" y="909" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="3">
+          <mxCell parent="1" style="vsdxID=4;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="1577" y="869" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="4" parent="3" style="text;vsdxID=4;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.2.1&lt;br/&gt;选餐下单&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="5">
+          <mxCell parent="1" style="vsdxID=5;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="977" y="869" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="6" parent="5" style="text;vsdxID=5;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.2.3&lt;br/&gt;支付&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="7">
+          <mxCell parent="1" style="vsdxID=6;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="1277" y="629" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="8" parent="7" style="text;vsdxID=6;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.2.4&lt;br/&gt;生成订单&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="9">
+          <mxCell parent="1" style="vsdxID=7;fillColor=none;gradientColor=none;shape=stencil(vVFBDgIhDHwNRxKE+IJ1/Ufjll0iLpuCLv5eSDWKevLgbaYznTatMF2cYEGhVUwUjri6IU3C7ITWbp6QXCpImF6YzgbCkcJ5HpgvUJ0VncKlJmTuU7VDqyuzLdM9O4EORaLcaIpa7yNoo75GqSwhuygpJEguzM1UDzSiLGOk9TDec1iKK+LyUf5lsf+tVcDzzNZ5z1961d/fUkr8UtPfAA==);strokeColor=#0c374b;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[[0.5,0,0],[0.5,0.5,0],[0,0.5,0],[0.5,1,0],[1,0.5,0],[0.15,0.85,0],[0.85,0.85,0],[0.85,0.15,0],[0.15,0.15,0]];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="160" width="160" x="1276" y="1109" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="10" parent="9" style="text;vsdxID=7;fillColor=none;gradientColor=none;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;verticalAlign=middle;align=center;overflow=block;blockOverflow=both;;html=1;" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;4.2.2&lt;br/&gt;膳食禁忌&lt;br/&gt;校验&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="140" x="10" y="20" as="geometry" />
+        </mxCell>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;菜单查询/订餐请求&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="11">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=13;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="1" width="160" x="1417" y="919" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;套餐清单/反馈&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="12">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=14;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="11" width="152" x="1425" y="949" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;禁忌冲突提示&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="13">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=36;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1322" y="1015" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;冲突确认&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="14">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=37;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1197" y="1015" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;支付结果&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="15">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=40;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="1" width="132" x="1151" y="918" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;支付确认&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="16">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=41;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="1" width="126" x="1154" y="958" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0c374b;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;订餐回执&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="背景" id="17">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=43;fillColor=none;gradientColor=none;shape=stencil(nZBLDoAgDERP0z3SIyjew0SURgSD+Lu9kMZoXLhwN9O+tukAlrNpJg1SzDH4QW/URgNYgZTkjA4UkwJUgGXng+6DX1zLfmoymdXo17xh5zmRJ6Q42BWCfc2oJfdAr+Yv+AP9Cb7OJ3H/2JG1HNGz/84klThPVCc=);strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;points=[];labelBackgroundColor=none;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="28" width="214" x="1249" y="835" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D1 套餐表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="18">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=44;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="120" x="1597" y="1169" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D2 订单表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="19">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=47;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="120" x="997" y="649" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D3 订单进度表&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="20">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=48;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="180" x="967" y="729" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="43">
+          <mxCell edge="1" parent="1" style="vsdxID=31;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1405" y="1125" as="sourcePoint" />
+              <mxPoint x="1591" y="998" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="44" parent="43" style="text;vsdxID=31;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=325.82806798353386" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;订单草稿&lt;/font&gt;&lt;font style=&quot;font-size:16.93px;font-family:Themed;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="225.84" as="geometry">
+            <mxPoint x="-113.92" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="背景" id="45">
+          <mxCell edge="1" parent="1" style="vsdxID=34;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1337" y="1111" as="sourcePoint" />
+              <mxPoint x="1337" y="989" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="46">
+          <mxCell edge="1" parent="1" style="vsdxID=35;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1377" y="989" as="sourcePoint" />
+              <mxPoint x="1376" y="1111" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D5 居民信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="21">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=51;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="160" x="1477" y="689" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D6 住宅信息&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="22">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=52;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="140" x="1677" y="689" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="47">
+          <mxCell edge="1" parent="1" style="vsdxID=38;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1297" y="929" as="sourcePoint" />
+              <mxPoint x="1133" y="929" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="48">
+          <mxCell edge="1" parent="1" style="vsdxID=39;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1297" y="969" as="sourcePoint" />
+              <mxPoint x="1136" y="969" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:25.4px;font-family:SimSun;color:#000000;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;D7 健康档案&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" tags="连接线" id="23">
+          <mxCell parent="1" style="verticalAlign=middle;align=center;overflow=block;blockOverflow=both;vsdxID=53;fillColor=none;gradientColor=none;shape=stencil(lZBLDoAgDERP0z3SI/i5h4koRAWC+Lu9kMaIJpq4m2lfJ20B80nWVgBnk3emF6tqvAQsgHOlpXDKBwVYAuatcaJzZtYNeVtHMqrRLDFhozkWJzjbyWWMfEXooHSCns0X+Cv3R+oNDeJanG5Oe88jQ4kehOUB);strokeColor=#000000;spacingTop=-1;spacingBottom=-1;spacingLeft=-1;spacingRight=-1;points=[[0.75,1,0],[0.25,1,0],[0.25,0,0],[0.75,0,0],[0.5,0,0],[0,0.5,0],[1,0.5,0],[0.5,1,0]];labelBackgroundColor=#ffffff;rounded=0;html=1;whiteSpace=wrap;" vertex="1">
+            <mxGeometry height="40" width="140" x="987" y="1169" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="24" parent="1" vertex="1">
+          <mxGeometry x="1579" y="929" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="25">
+          <mxCell edge="1" parent="1" source="2" style="vsdxID=11;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;" target="24">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="26" parent="1" vertex="1">
+          <mxGeometry x="1578" y="969" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="27">
+          <mxCell edge="1" parent="1" source="2" style="vsdxID=12;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;" target="26">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="-1" as="offset" />
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="28">
+          <mxCell edge="1" parent="1" source="23" style="vsdxID=56;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="9">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint as="offset" />
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="29">
+          <mxCell edge="1" parent="1" source="22" style="vsdxID=55;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.85;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;" target="3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="30">
+          <mxCell edge="1" parent="1" source="21" style="vsdxID=54;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.14375;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;" target="3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="31" parent="1" vertex="1">
+          <mxGeometry x="1287" y="748" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="49">
+          <mxCell edge="1" parent="1" style="vsdxID=57;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+              <mxPoint x="1421" y="1141" as="sourcePoint" />
+              <mxPoint x="1608" y="1015" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="50" parent="49" style="text;vsdxID=57;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=325.82806798353397" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;返回修改&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="225.84" as="geometry">
+            <mxPoint x="-113.92" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="背景" id="32">
+          <mxCell edge="1" parent="1" source="31" style="vsdxID=50;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="20">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="33" parent="1" vertex="1">
+          <mxGeometry x="1287" y="670" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="背景" id="34">
+          <mxCell edge="1" parent="1" source="33" style="vsdxID=49;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="19">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="35">
+          <mxCell edge="1" parent="1" source="18" style="vsdxID=46;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="9">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="36">
+          <mxCell edge="1" parent="1" source="18" style="vsdxID=45;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" target="3">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="背景" id="37">
+          <mxCell edge="1" parent="1" source="5" style="vsdxID=22;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.85;exitY=0.14375;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.14375;entryY=0.85;entryDx=0;entryDy=0;entryPerimeter=0;" target="7">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="38" parent="37" style="text;vsdxID=22;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=325.82807167948437" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;已支付订单&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="225.84" as="geometry">
+            <mxPoint x="-113.92" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="背景" id="39">
+          <mxCell edge="1" parent="1" source="5" style="vsdxID=27;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.85;exitY=0.85;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.14375;entryY=0.14375;entryDx=0;entryDy=0;entryPerimeter=0;" target="9">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="40" parent="39" style="text;vsdxID=27;edgeStyle=none;startArrow=block;endArrow=none;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=34.17193201646609" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;font style=&quot;font-size:16.93px;font-family:SimSun;color:#0f4861;direction:ltr;letter-spacing:0px;line-height:120%;opacity:1&quot;&gt;校验通过&lt;br/&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="225.84" as="geometry">
+            <mxPoint x="-112.92" y="-1.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="背景" id="41">
+          <mxCell edge="1" parent="1" source="7" style="vsdxID=42;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=#000000;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="2">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <mxCell id="42" parent="41" style="text;vsdxID=42;edgeStyle=none;startArrow=none;endArrow=block;startSize=5;endSize=5;strokeColor=none;spacingTop=4;spacingBottom=4;spacingLeft=4;spacingRight=4;verticalAlign=middle;html=1;labelBackgroundColor=#ffffff;rounded=0;align=center;fillColor=none;gradientColor=none;whiteSpace=wrap;;html=1;;rotation=270" value="&lt;div style=&quot;font-size: 1px&quot;&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1" relative="1" width="120" as="geometry">
+            <mxPoint x="-60" y="-0.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <UserObject label="" tags="连接线 连接线 流程图 连接线 流程图" id="51">
+          <mxCell parent="1" vertex="1" visible="0">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="h-l64DicgRAcPHb2oyU4-51" edge="1" parent="1" source="10" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
